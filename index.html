@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pembayaran QRIS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  background: #111827;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.desc {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.qris-box {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.qris-box img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.nominal {
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 14px;
+  background: #38bdf8;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+  transform: scale(1.02);
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+  </style>
+</head>
+<body>  <div class="container">
+    <div class="logo">QRIS PAYMENT</div>
+    <div class="desc">
+      Scan QRIS di bawah untuk melakukan pembayaran.
+    </div><div class="qris-box">
+  <!-- GANTI qris.png DENGAN FOTO QRIS KAMU SENDIRI -->
+  <img src="Qris.jpeg" alt="QRIS">
+</div>
+
+<div class="nominal">
+  Minimal Pembayaran: Rp1.000
+</div>
+
+<a href="https://wa.me/6283182386351" class="btn">
+  Konfirmasi Pembayaran
+</a>
+
+<div class="footer">
+  © 2026 Pembayaran Aman Menggunakan QRIS
+</div>
+
+  </div></body>
+</html>
